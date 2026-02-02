@@ -1,0 +1,123 @@
+/* body {
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+.container-lista {
+  text-align: center;
+}
+
+.container-lista label {
+  margin: 10px;
+  font-weight: bold;
+}
+.container-lista input {
+  margin: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1rem;
+  padding: 10px 20px;
+}
+
+.lista-tarefas {
+}
+.lista-tarefas li {
+  text-align: left;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.25rem;
+  margin: 10px;
+  padding: 4px;
+}
+.lista-tarefas button {
+  margin-left: 20px;
+  font-size: 1rem;
+  background-color: yellow;
+  border: solid 2px black;
+  padding: 5px 10px;
+}
+.botao-adicionar {
+  border: none;
+  background-color: DarkSlateGray;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: solid 1.6px black;
+  border-radius: 2px;
+  margin: 10px;
+  font-size: 0.9rem;
+} */
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  font-style: italic; /* deixa em estilo manuscrito */
+  background-color: #f7f7f7;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input {
+  width: 70%;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-style: italic;
+}
+
+.botao-adicionar {
+  padding: 9px 12px;
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-style: italic;
+}
+
+.botao-adicionar:hover {
+  background-color: #43a047;
+}
+
+.lista-tarefas {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.lista-tarefas li {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  border: 1px solid #ddd;
+}
+
+.lista-tarefas button {
+  background: #ff5c5c;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-style: italic;
+}
+
+.lista-tarefas button:hover {
+  background: #e64a4a;
+}
